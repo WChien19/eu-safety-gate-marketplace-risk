@@ -18,7 +18,7 @@ Files
 File	Contents：
 Safety_Gate_Final_Project.ipynb	Main notebook: data download, quality checks, SQLite database, EDA, features, two models, conclusions
 Final_SQL_Queries.ipynb	The 10 SQL queries only, each with What / How / Why comments and output
-Final_Presentation.pdf	Slides used in class
+Final_Presentation_slides.pdf	Slides used in class
 
 How to run：
 Python 3 with pandas, numpy, matplotlib, seaborn, scikit-learn, requests. No API keys needed.
